@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Ingrid Kauanny | Desenvolvedora de Software & Lash Designer">
+  <title>Ingrid Kauanny | Dev & Criadora de Soluções</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="bg-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <header class="navbar">
+    <a href="#hero" class="logo">IK<span>.</span>dev</a>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#projeto">Projeto</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+<section id="hero" class="hero">
+  <div class="hero-content">
+    <p class="tagline">Engenharia de Software • Front & Back-end • Lash Designer</p>
+    <h1>Olá, sou <span class="gradient-text">Ingrid Kauanny</span></h1>
+    <p class="typing-container">Transformo ideias em <span id="typing-text"></span><span class="cursor">|</span></p>
+    <div class="hero-buttons">
+      <a href="#contato" class="btn primary">Contrate para Freelance</a>
+      <a href="#projeto" class="btn secondary">Ver Projeto em Destaque</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="photo-wrapper">
+      <!-- 🔴 SUBSTITUA "sua-foto.jpg" PELO CAMINHO REAL DA SUA FOTO -->
+      <img src="sua-foto.jpg" alt="Foto de Ingrid Kauanny" class="profile-photo">
+    </div>
+  </div>
+</section>
+
+    <section id="sobre" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Quem Sou <span class="highlight">Eu</span></h2>
+        <div class="about-grid">
+          <div class="about-card glass">
+            <h3>🎓 Acadêmica & Dev</h3>
+            <p>Bacharel em Engenharia de Software, no 2º período, com cursos profissionalizantes em programação. Aos 19 anos, já domino a cadeia completa de desenvolvimento: do planejamento ao deploy.</p>
+          </div>
+          <div class="about-card glass">
+            <h3>💻 Stack Técnica</h3>
+            <ul class="tech-list">
+              <li>Python</li>
+              <li>JavaScript (ES6+)</li>
+              <li>HTML5 & CSS3</li>
+              <li>Front-end Responsivo</li>
+              <li>Back-end & APIs</li>
+              <li>Lógica & Arquitetura</li>
+            </ul>
+          </div>
+          <div class="about-card glass">
+            <h3>✨ Diferencial</h3>
+            <p>Una minha experiência como Lash Designer com minha paixão por código. Isso me dá uma visão única de UX/UI, gestão de projetos e foco na experiência do cliente final.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projeto" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Projeto em <span class="highlight">Destaque</span></h2>
+        <div class="project-card glass">
+          <div class="project-header">
+            <h3>LashBook • Agendamento & Catálogo Profissional</h3>
+            <span class="badge">Full-stack</span>
+          </div>
+          <p>Plataforma completa desenvolvida para profissionalizar a área de cílios. Permite agendamento online, exibição interativa de catálogo, gestão de horários e confirmação automática.</p>
+          <div class="project-techs">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python/Back-end</span>
+          </div>
+          <div class="project-buttons">
+            <a href="https://ingridkauaany.github.io/agendamentos/" class="btn secondary" target="_blank">🔗 Acessar Projeto</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section fade-in">
+      <div class="container">
+        <h2 class="section-title">Vamos <span class="highlight">Trabalhar Juntos?</span></h2>
+        <p class="contact-sub">Estou disponível para projetos freelance, colaborações em equipe e desafios full-stack. Sua ideia merece código limpo, entrega ágil e comunicação clara.</p>
+        <form class="contact-form glass" id="contactForm">
+          <input type="text" name="nome" placeholder="Seu nome" required>
+          <input type="email" name="email" placeholder="Seu e-mail" required>
+          <select name="tipo" required>
+            <option value="" disabled selected>Tipo de projeto</option>
+            <option value="site">Site Institucional</option>
+            <option value="sistema">Sistema Web / App</option>
+            <option value="automacao">Automação / Back-end</option>
+            <option value="outro">Outro</option>
+          </select>
+          <textarea name="mensagem" rows="5" placeholder="Descreva brevemente sua ideia ou demanda..." required></textarea>
+          <button type="submit" class="btn primary">Enviar Solicitação</button>
+        </form>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/ingridkauaany">LinkedIn</a> • <a href="https://www.github.com/ingridkauaany" >GitHub</a> • <a href="https://www.instagram.com/ingridkauaany/">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Ingrid Kauanny. Desenvolvido com 💜 & JavaScript puro.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
